@@ -1,0 +1,32 @@
+{
+  "simulationYear": "0 PY",
+  "timeMode": "paused",
+  "planetType": "terrestrial",
+  "planet": null,
+  "species": [],
+  "activeThreats": [],
+  "milestones": [],
+  "milestoneCount": 0,
+  "observerLog": [],
+  "environment": {
+    "climate": "temperate",
+    "atmosphere": "breathable",
+    "geology": "stable",
+    "seaLevel": "nominal",
+    "iceCaps": "present",
+    "temperature": 15,
+    "oceans": 0.3
+  },
+  "hidden": {
+    "diseaseRisk": 0,
+    "cropYield": 0,
+    "socialStability": 0,
+    "resourceDepletion": 0,
+    "geologicalPressure": 0,
+    "climateTrend": 0,
+    "oceanChemistry": 0
+  },
+  "focusSpecies": null,
+  "createdAt": "2026-07-09T09:43:46.166Z",
+  "updatedAt": "2026-07-09T09:43:46.169Z"
+}
